@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0c10">
+  <title>Nudgr Arcade — Play five browser games</title>
+  <meta name="description" content="Play The Box, Squad, Empire, Archipelago and Frenchville in your browser. From island exploration to tactical combat to French bulldog mischief.">
+  <link rel="canonical" href="https://nudgr.live/">
+  <link rel="icon" href="/pixel.svg" type="image/svg+xml">
+  <link rel="preload" href="/anton.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/arcade.css?v=2">
+  <script src="/arcade.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="/pixel.svg" width="42" height="42" alt="">Nudgr<span>Arcade</span></div>
+    <button hidden type="button" id="random">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 4.4-3M14 9c1.4-2 2.5-3 4-3h3m-3-3 3 3-3 3"/></svg>
+      Surprise me
+    </button>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>Pick your <em>game.</em></h1>
+      <span class="hint">Best on desktop with a keyboard &amp; mouse</span>
+    </div>
+    <nav aria-label="Game library">
+      <a href="https://thebox.nudgr.live/" id="thebox">
+        <img src="/covers/thebox.webp" alt="">
+        <div><span>First-person sandbox</span><h2>The Box</h2>
+          <p>Scout the terrain, hunt down hostiles and secure the cache.</p>
+          <strong>Play The Box</strong>
+        </div>
+      </a>
+      <a href="https://squad.nudgr.live/" id="squad">
+        <img src="/covers/squad.webp" alt="">
+        <div><span>Infantry tactics</span><h2>Squad</h2>
+          <p>Give your squad orders. Watch the next 30 seconds unfold.</p>
+          <strong>Play Squad</strong>
+        </div>
+      </a>
+      <a href="https://empire.nudgr.live/" id="empire">
+        <img src="/covers/empire.webp" alt="">
+        <div><span>Turn-based strategy</span><h2>Empire</h2>
+          <p>Build a fleet, capture cities and outthink a rival commander.</p>
+          <strong>Play Empire</strong>
+        </div>
+      </a>
+      <a href="https://archipelago.nudgr.live/" id="archipelago">
+        <img src="/covers/archipelago.webp" alt="">
+        <div><span>Island exploration</span><h2>Archipelago</h2>
+          <p>Paddle beyond the reef, chart new islands and grow your village.</p>
+          <strong>Play Archipelago</strong>
+        </div>
+      </a>
+      <a href="https://frenchville.nudgr.live/" id="frenchville">
+        <img src="/covers/frenchville.webp" alt="">
+        <div><span>Dog simulator</span><h2>Frenchville</h2>
+          <p>You're a French bulldog. Cause chaos and dodge crate time.</p>
+          <strong>Play Frenchville</strong>
+        </div>
+      </a>
+    </nav>
+  </main>
+  <footer><span>nudgr.live</span><i></i><span class="keys">← &nbsp; → &nbsp; Browse &nbsp; / &nbsp; Enter to play</span></footer>
+</body>
+</html>
